@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "default_aoi": "swat",
+  "areas": {
+    "swat": {
+      "name": "Swat",
+      "type": "district",
+      "dataset": "geo2019",
+      "id_field": "shapeID",
+      "id_value": "23200576B1823729187559",
+      "name_field": "shapeName",
+      "expected_name": "Swat",
+      "reference_year": 2019,
+      "provisional": true
+    },
+    "development-window": {
+      "name": "Original development window",
+      "type": "bbox",
+      "crs": "EPSG:4326",
+      "bounds": [
+        71.1,
+        34.1,
+        71.9,
+        34.9
+      ],
+      "purpose": "development"
+    }
+  },
+  "candidate_tiles": {
+    "srtm": [
+      "N34E071",
+      "N34E072",
+      "N35E072"
+    ]
+  }
+}

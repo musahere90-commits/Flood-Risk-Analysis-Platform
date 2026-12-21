@@ -1,0 +1,3 @@
+# PHASE 2 14 REPORT
+
+COMPLETE. [Reporting service](REPORTING_ENGINE.md) and [formats](EXPORT_FORMATS.md) extend the existing Reports Center. Live API checks regenerated all seven categories and independently matched every downloaded JSON, PDF and CSV digest. August Swat mean was 180.83084444431444 mm. Three export tests and 38 frontend tests passed. WebView2 opened the genuine report with all three download actions. Automated browser printing timed out, so the checked PDF download now runs independently of the browser print subsystem. Header, footer and embedded JSON digest tested. PDF typography has not been visually inspected. Sessions expire on restart or eviction.

@@ -1,0 +1,566 @@
+{
+  "action": "workflow",
+  "artifacts": {
+    "docs/data-compatibility-report.md": "8c5460350c7e2d66a503ab23154b17195f8909d579e9229d4ae4cf39120dbb82",
+    "docs/data-inventory-report.md": "d364f6c0587323daac0f574980e8cd7ca47961bfb0befa2be0ca9a40714283e9",
+    "docs/data-quality-report.md": "81482a024e1dc47ee00c67386a5f063145c62aadb1f6cc3172eade26713113c9",
+    "docs/data-rainfall-report.md": "9bd66805f625bc275767ea6c2065ed948c4f889b15486116256ea8880f332665",
+    "docs/data-readiness-report.md": "e1cb9e1a256603d59113e0ecd9bdf88812e7a92cdf0a8801f41f0fbae354a119",
+    "reports/data-compatibility/compatibility.json": "34ab068dab9a046cc19787afbf6a36022cd31ff29fd6f18502ea21252e6fe084",
+    "reports/data-inventory/inventory.json": "d1173dac3ccef2d7c465d67e978238c6781a5b84a31ca06f9aaed3dc083a330a",
+    "reports/data-quality/quality.json": "b85708840d94acca8a6542eb63639552733d762adc40ddb3d15970c2e9782b9c",
+    "reports/data-rainfall/rainfall.json": "e2162c61201663e0cc3fffac20676e5716dc9feb43c111e6c53aa7121dad6e48",
+    "reports/data-readiness/readiness.json": "de3439f1dba68ae85998753ea914895dd50688174cca5c7a644be9cfb6af130a"
+  },
+  "child_sha256": {
+    "swat-2-6-24": "3f1b7f7a563113e9d86fb0873e93cc87f3dd60d3106486d270c82812071d86ee",
+    "swat-2-6-25": "ff44161189987c85ba72854a889e79e730bd50d662bd0da228542a0c0928104c"
+  },
+  "context": {
+    "aoi": {
+      "area_km2": 5023.359603539533,
+      "bounds": [
+        72.11026181662959,
+        34.53656638802846,
+        72.82688134959466,
+        35.85031503291248
+      ],
+      "feature": "23200576B1823729187559",
+      "key": "swat",
+      "name": "Swat",
+      "provisional": true,
+      "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+      "year": 2019
+    },
+    "aoi_source": "geo2019",
+    "classification": "Environmental workflow / offline evidence",
+    "compatibility": {
+      "crs_match": null,
+      "evidence": {
+        "chirps/chirps-v3.0.2022.08.tif": {
+          "nodata": "NOT_ASSESSED",
+          "overlap": "NOT_ASSESSED",
+          "provenance": "NOT_ASSESSED",
+          "ready": false,
+          "reasons": [
+            "NOT_AVAILABLE",
+            "single month demonstration"
+          ],
+          "source_nodata": null,
+          "version": null
+        },
+        "rivers/HydroRIVERS_v10_as_shp.zip": {
+          "nodata": null,
+          "overlap": "NOT_ASSESSED",
+          "provenance": "NOT_ASSESSED",
+          "ready": false,
+          "reasons": [
+            "NOT_AVAILABLE",
+            "LICENSE_REVIEW_REQUIRED"
+          ],
+          "source_nodata": null,
+          "version": null
+        },
+        "srtm/N34E072.SRTMGL1.hgt.zip": {
+          "nodata": "NOT_ASSESSED",
+          "overlap": "NOT_ASSESSED",
+          "provenance": "NOT_ASSESSED",
+          "ready": false,
+          "reasons": [
+            "NOT_AVAILABLE"
+          ],
+          "source_nodata": null,
+          "version": null
+        },
+        "srtm/N35E072.SRTMGL1.hgt.zip": {
+          "nodata": "NOT_ASSESSED",
+          "overlap": "NOT_ASSESSED",
+          "provenance": "NOT_ASSESSED",
+          "ready": false,
+          "reasons": [
+            "NOT_AVAILABLE"
+          ],
+          "source_nodata": null,
+          "version": null
+        }
+      },
+      "missing_or_unverified": [
+        "chirps/chirps-v3.0.2022.08.tif",
+        "srtm/N34E072.SRTMGL1.hgt.zip",
+        "srtm/N35E072.SRTMGL1.hgt.zip",
+        "rivers/HydroRIVERS_v10_as_shp.zip"
+      ],
+      "overlap": null,
+      "rainfall_interval_complete": false,
+      "resolution_degrees": {},
+      "status": "UNVERIFIED",
+      "strategy": "Aggregate at native rainfall support. Preserve fine terrain and river features separately.",
+      "temporal_context": "Static elevation (2000 mission), river reference and provisional 2019 AOI. No contemporaneous river observations inferred."
+    },
+    "config_sha256": "841ba7bf453cc55b1d2d7bba766a18ea2cd90996ff2cc55ec7c25d2c939f321b",
+    "coverage": {
+      "elevation_posts": {
+        "by_tile": {},
+        "nodata": null,
+        "nodata_percent": null,
+        "percent": null,
+        "shared_posts_excluded": null,
+        "total": 0,
+        "valid": 0
+      },
+      "footprint": {
+        "area_km2": null,
+        "missing_km2": null,
+        "missing_percent": null,
+        "percent": null,
+        "status": "UNVERIFIED"
+      },
+      "nominal": "COMPLETE",
+      "rainfall_gaps": [
+        "2022-08"
+      ]
+    },
+    "eligible_ids": [
+      "geo2019",
+      "kp-citations-v2"
+    ],
+    "inputs": [
+      {
+        "attribution": "CHC CHIRPS v3, doi:10.15780/G2JQ0P",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "chirps/chirps-v3.0.2022.08.tif",
+        "license": "CC BY 4.0 conditions",
+        "path": "rainfall/chirps/v3/chirps-v3.0.2022.08.tif",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "NASA JPL (2013), doi:10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "srtm/N34E072.SRTMGL1.hgt.zip",
+        "license": "One arc-second elevation distribution policy; review granule notices",
+        "path": "dem/srtm/003/N34E072.SRTMGL1.hgt.zip",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "NASA JPL (2013), doi:10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "srtm/N35E072.SRTMGL1.hgt.zip",
+        "license": "One arc-second elevation distribution policy; review granule notices",
+        "path": "dem/srtm/003/N35E072.SRTMGL1.hgt.zip",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "HydroSHEDS Exhibit B and Lehner & Grill (2013)",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "rivers/HydroRIVERS_v10_as_shp.zip",
+        "license": "HydroSHEDS core license; no standalone redistribution",
+        "path": "rivers/hydrorivers/v1/HydroRIVERS_v10_as_shp.zip",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "geoBoundaries / Wikipedia",
+        "blockers": [],
+        "bounds": [
+          72.11026181662959,
+          34.53656638802846,
+          72.82688134959466,
+          35.85031503291248
+        ],
+        "bytes": 1083242,
+        "category": "boundary",
+        "checks": {
+          "geometry": "PASS",
+          "integrity": "PASS",
+          "licensing": "WARNING",
+          "provenance": "WARNING",
+          "registration": "PASS"
+        },
+        "classification": "PINNED_SOURCE",
+        "crs": "EPSG:4326",
+        "dataset_id": "geo2019",
+        "file_exists": true,
+        "license": "Public Domain per catalog, review underlying source",
+        "name": "geoBoundaries PAK ADM2",
+        "nodata": null,
+        "original_filename": "geoBoundaries-PAK-ADM2.geojson",
+        "path": "boundaries/geoBoundaries-PAK-ADM2.geojson",
+        "provider": "William & Mary geoLab",
+        "quality": "WARNING",
+        "ready": true,
+        "receipt": null,
+        "receipt_exists": false,
+        "registration": "PINNED_MANIFEST",
+        "resolution": null,
+        "retrieved": null,
+        "scope": "provisional local reference only",
+        "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+        "source_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson",
+        "state": "READY_FOR_ANALYSIS",
+        "temporal_coverage": 2019,
+        "validation": "VALID",
+        "version": "PAK-ADM2-23200576",
+        "warnings": [
+          "Original retrieval timestamp unknown",
+          "2019 provisional geography"
+        ]
+      },
+      {
+        "classification": "CITATION_NOTES",
+        "dataset_id": "kp-citations-v2",
+        "path": "data/interim/kp-citations-v2.csv",
+        "receipt_sha256": "16c7c114e90f0578635fb4ae7a9d65712830c15af6fd9587eb943ec5b1e5be63",
+        "sha256": "f18ee7d43ddec92ddbe0f5b16b6f66df39681923cfb68f278aa53f4b7d402173",
+        "state": "CHECKSUM_MATCHED"
+      }
+    ],
+    "job": "swat-2-6",
+    "months": [
+      "2022-08"
+    ],
+    "outputs": "data/processed/analysis/swat-2-6",
+    "parameters": {
+      "analysis": {
+        "baseline": null,
+        "distance_breaks": [
+          250,
+          500,
+          1000,
+          2500
+        ],
+        "elevation_breaks": [
+          500,
+          1500,
+          3000
+        ],
+        "end": "2022-08",
+        "max_distance_m": 10000,
+        "minimum_years": 3,
+        "river_m": 250,
+        "seasons": {
+          "Jun-Sep": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "slope_breaks": [
+          5,
+          15,
+          30
+        ],
+        "start": "2022-08",
+        "terrain_m": 30
+      },
+      "assessment": {
+        "anchors": {
+          "annual_mm": [
+            0,
+            2500
+          ],
+          "anomaly_mm": [
+            -100,
+            200
+          ],
+          "daily_equivalent": [
+            0,
+            14
+          ],
+          "density": [
+            0,
+            2
+          ],
+          "distance_m": [
+            0,
+            5000
+          ],
+          "elevation_m": [
+            300,
+            3000
+          ],
+          "rain_mm": [
+            0,
+            400
+          ],
+          "slope_deg": [
+            0,
+            30
+          ]
+        },
+        "calibration": "PROVISIONAL_UNCALIBRATED",
+        "method": "Clipped linear weighted sum",
+        "minimum_coverage": 0.8,
+        "missing_policy": "All positive-weight inputs required at every scored location",
+        "normalized": {
+          "distance_m": 0.25,
+          "elevation_m": 0.25,
+          "rain_mm": 0.25,
+          "slope_deg": 0.25
+        },
+        "perturbation": 0.2,
+        "thresholds": [
+          0.33,
+          0.67
+        ],
+        "weights": {
+          "distance_m": 1,
+          "elevation_m": 1,
+          "rain_mm": 1,
+          "slope_deg": 1
+        }
+      },
+      "child_sha256": {
+        "swat-2-6-24": "3f1b7f7a563113e9d86fb0873e93cc87f3dd60d3106486d270c82812071d86ee",
+        "swat-2-6-25": "ff44161189987c85ba72854a889e79e730bd50d662bd0da228542a0c0928104c"
+      },
+      "month": "2022-08"
+    },
+    "software": {
+      "GDAL": "GDAL 3.11.4 \"Eganville\", released 2025/09/04",
+      "geopandas": "1.1.4",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "pyogrio": "0.11.1",
+      "pyproj": "3.7.1",
+      "python": "3.10.21",
+      "shapely": "2.1.2"
+    },
+    "source_crs": "urn:ogc:def:crs:OGC:1.3:CRS84",
+    "started": "2026-12-18T21:32:42.785166+00:00",
+    "target_crs": "EPSG:32643"
+  },
+  "ended": "2026-12-18T21:32:43.371204+00:00",
+  "limitations": [
+    "Verification checks recorded evidence. It cannot establish scientific accuracy.",
+    "Screening is provisional. Hazard, exposure and vulnerability require separate evidence."
+  ],
+  "stages": {
+    "analysis": {
+      "errors": [],
+      "statistics": {
+        "features": "BLOCKED",
+        "historical": "COMPLETE",
+        "rainfall": "DATA_UNAVAILABLE",
+        "rivers": "DATA_UNAVAILABLE",
+        "terrain": "DATA_UNAVAILABLE"
+      },
+      "status": "PARTIALLY_COMPLETE",
+      "warnings": []
+    },
+    "assessment": {
+      "errors": [],
+      "statistics": {
+        "evidence": {
+          "citation_observations": 8,
+          "documented_coordinates": 0,
+          "exposure": "EXPOSURE_DATA_UNAVAILABLE",
+          "future_sources": {
+            "exposure": [
+              "population",
+              "buildings",
+              "roads",
+              "bridges",
+              "critical_facilities",
+              "healthcare"
+            ],
+            "vulnerability": [
+              "infrastructure_condition",
+              "fragility",
+              "social_vulnerability"
+            ]
+          },
+          "hazard": "HAZARD_DATA_UNAVAILABLE",
+          "overlap_review": [
+            "ndma-3.1.3.5",
+            "pdma-7416-swat"
+          ],
+          "requirements": [
+            "Independent dated inundation footprints and non-flood reference samples",
+            "Review positional accuracy, event independence and spatial/temporal holdouts",
+            "Hazard frequency and intensity, aligned asset inventories and vulnerability functions"
+          ],
+          "risk": "RISK_ASSESSMENT_BLOCKED",
+          "validation": "INDEPENDENT_LABELS_REQUIRED",
+          "vulnerability": "VULNERABILITY_DATA_UNAVAILABLE"
+        },
+        "indicators": {
+          "annual_mm": false,
+          "anomaly_mm": false,
+          "daily_equivalent": false,
+          "density": false,
+          "distance_m": false,
+          "elevation_m": false,
+          "rain_mm": false,
+          "slope_deg": false
+        }
+      },
+      "status": "DATA_UNAVAILABLE",
+      "warnings": [
+        "rainfall/chirps/v3/chirps-v3.0.2022.08.tif NOT_AVAILABLE, single month demonstration",
+        "dem/srtm/003/N34E072.SRTMGL1.hgt.zip NOT_AVAILABLE",
+        "dem/srtm/003/N35E072.SRTMGL1.hgt.zip NOT_AVAILABLE",
+        "rivers/hydrorivers/v1/HydroRIVERS_v10_as_shp.zip NOT_AVAILABLE, LICENSE_REVIEW_REQUIRED",
+        "input readiness gate failed: chirps/chirps-v3.0.2022.08.tif, srtm/N34E072.SRTMGL1.hgt.zip, srtm/N35E072.SRTMGL1.hgt.zip, rivers/HydroRIVERS_v10_as_shp.zip, alignment",
+        "A complete Phase 2.4 feature job is required",
+        "Unavailable indicator distance_m",
+        "Unavailable indicator elevation_m",
+        "Unavailable indicator rain_mm",
+        "Unavailable indicator slope_deg"
+      ]
+    },
+    "inventory": {
+      "errors": [],
+      "statistics": {
+        "compatibility": {
+          "crs_match": null,
+          "evidence": {
+            "chirps/chirps-v3.0.2022.08.tif": {
+              "nodata": "NOT_ASSESSED",
+              "overlap": "NOT_ASSESSED",
+              "provenance": "NOT_ASSESSED",
+              "ready": false,
+              "reasons": [
+                "NOT_AVAILABLE",
+                "single month demonstration"
+              ],
+              "source_nodata": null,
+              "version": null
+            },
+            "rivers/HydroRIVERS_v10_as_shp.zip": {
+              "nodata": null,
+              "overlap": "NOT_ASSESSED",
+              "provenance": "NOT_ASSESSED",
+              "ready": false,
+              "reasons": [
+                "NOT_AVAILABLE",
+                "LICENSE_REVIEW_REQUIRED"
+              ],
+              "source_nodata": null,
+              "version": null
+            },
+            "srtm/N34E072.SRTMGL1.hgt.zip": {
+              "nodata": "NOT_ASSESSED",
+              "overlap": "NOT_ASSESSED",
+              "provenance": "NOT_ASSESSED",
+              "ready": false,
+              "reasons": [
+                "NOT_AVAILABLE"
+              ],
+              "source_nodata": null,
+              "version": null
+            },
+            "srtm/N35E072.SRTMGL1.hgt.zip": {
+              "nodata": "NOT_ASSESSED",
+              "overlap": "NOT_ASSESSED",
+              "provenance": "NOT_ASSESSED",
+              "ready": false,
+              "reasons": [
+                "NOT_AVAILABLE"
+              ],
+              "source_nodata": null,
+              "version": null
+            }
+          },
+          "missing_or_unverified": [
+            "chirps/chirps-v3.0.2022.08.tif",
+            "srtm/N34E072.SRTMGL1.hgt.zip",
+            "srtm/N35E072.SRTMGL1.hgt.zip",
+            "rivers/HydroRIVERS_v10_as_shp.zip"
+          ],
+          "overlap": null,
+          "rainfall_interval_complete": false,
+          "resolution_degrees": {},
+          "status": "UNVERIFIED",
+          "strategy": "Aggregate at native rainfall support. Preserve fine terrain and river features separately.",
+          "temporal_context": "Static elevation (2000 mission), river reference and provisional 2019 AOI. No contemporaneous river observations inferred."
+        },
+        "missing_tiles": [
+          "N34E072",
+          "N35E072"
+        ],
+        "rainfall": {
+          "acquired": 0,
+          "complete_interval": false,
+          "completeness_percent": 0.0,
+          "duplicates": [],
+          "expected": 1,
+          "first_available": null,
+          "gaps": [
+            "2022-08"
+          ],
+          "invalid": [],
+          "last_available": null,
+          "minimum_observed_spatial_percent": null,
+          "missing": [
+            "2022-08"
+          ],
+          "scope": "single-month demonstration",
+          "spatially_assessed": 0,
+          "spatially_complete": 0,
+          "valid": 0
+        },
+        "readiness": {
+          "blockers": {
+            "alignment": [
+              "UNVERIFIED"
+            ],
+            "chirps/chirps-v3.0.2022.08.tif": [
+              "NOT_AVAILABLE",
+              "single month demonstration"
+            ],
+            "rivers/HydroRIVERS_v10_as_shp.zip": [
+              "NOT_AVAILABLE",
+              "LICENSE_REVIEW_REQUIRED"
+            ],
+            "srtm/N34E072.SRTMGL1.hgt.zip": [
+              "NOT_AVAILABLE"
+            ],
+            "srtm/N35E072.SRTMGL1.hgt.zip": [
+              "NOT_AVAILABLE"
+            ]
+          },
+          "ready": false,
+          "scope": "Input readiness only. Select and justify a historical interval before modelling."
+        },
+        "required_tiles": [
+          "N34E072",
+          "N35E072"
+        ],
+        "river_spatial": null,
+        "river_terms": null,
+        "river_validation": "NOT_AVAILABLE"
+      },
+      "status": "BLOCKED",
+      "warnings": []
+    }
+  },
+  "status": "INCOMPLETE"
+}

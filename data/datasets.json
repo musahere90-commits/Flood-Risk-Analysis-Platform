@@ -1,0 +1,59 @@
+{
+  "geo2019": {
+    "version": "PAK-ADM2-23200576",
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson",
+    "path": "boundaries/geoBoundaries-PAK-ADM2.geojson",
+    "limit": 2000000,
+    "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+    "mode": "existing"
+  },
+  "chirps": {
+    "version": "3.0 monthly 2022-08",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/tifs/chirps-v3.0.2022.08.tif",
+    "path": "rainfall/chirps/v3/chirps-v3.0.2022.08.tif",
+    "limit": 85000000,
+    "mode": "fetch"
+  },
+  "rivers": {
+    "version": "HydroRIVERS 1.0 Asia",
+    "url": "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_as_shp.zip",
+    "path": "rivers/hydrorivers/v1/HydroRIVERS_v10_as_shp.zip",
+    "limit": 110000000,
+    "mode": "terms"
+  },
+  "srtm": {
+    "version": "SRTMGL1.003",
+    "url": "https://search.earthdata.nasa.gov/search?q=SRTMGL1.003",
+    "path": "dem/srtm/003/N34E071.SRTMGL1.hgt.zip",
+    "limit": 30000000,
+    "mode": "manual"
+  },
+  "wfp": {
+    "version": "89702b04537045b29519bd356fc85625 layer 0 metadata",
+    "url": "https://services.arcgis.com/Sf0q24s0oDKgX14j/ArcGIS/rest/services/pak_admbnda_adm2_wfp_20220909/FeatureServer/0?f=json",
+    "path": "boundaries/wfp/20220909/layer.json",
+    "limit": 1000000,
+    "mode": "metadata"
+  },
+  "srtm-catalog": {
+    "version": "SRTMGL1.003 tile search",
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=SRTMGL1&version=003&bounding_box=71.1,34.1,71.9,34.9&page_size=5",
+    "path": "dem/srtm/003/catalog.json",
+    "limit": 1000000,
+    "mode": "metadata"
+  },
+  "pdma": {
+    "version": "DSR 7312",
+    "url": "https://rms.pdma.gov.pk/ViewDSR.aspx?DSRID=7312",
+    "path": "flood_events/pdma/2025/7312.html",
+    "limit": 3000000,
+    "mode": "manual"
+  },
+  "ndma": {
+    "version": "section 3.1.3.5",
+    "url": "https://www.ndma.gov.pk/public/storage/ia-books/December2025/3tIBh1a2z8Ohx2RVy8w2.pdf#page=18",
+    "path": "flood_events/ndma/2025/swat.pdf",
+    "limit": 20000000,
+    "mode": "manual"
+  }
+}

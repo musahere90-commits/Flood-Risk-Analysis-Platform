@@ -1,0 +1,515 @@
+{
+  "action": "run",
+  "artifacts": {},
+  "context": {
+    "aoi": {
+      "area_km2": 5023.359603539533,
+      "bounds": [
+        72.11026181662959,
+        34.53656638802846,
+        72.82688134959466,
+        35.85031503291248
+      ],
+      "feature": "23200576B1823729187559",
+      "key": "swat",
+      "name": "Swat",
+      "provisional": true,
+      "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+      "year": 2019
+    },
+    "aoi_source": "geo2019",
+    "classification": "EXPLORATORY SUSCEPTIBILITY / PROVISIONAL UNCALIBRATED",
+    "compatibility": {
+      "crs_match": null,
+      "missing_or_unverified": [
+        "chirps/chirps-v3.0.2022.08.tif",
+        "srtm/N34E072.SRTMGL1.hgt.zip",
+        "srtm/N35E072.SRTMGL1.hgt.zip",
+        "rivers/HydroRIVERS_v10_as_shp.zip"
+      ],
+      "overlap": null,
+      "rainfall_interval_complete": false,
+      "resolution_degrees": {},
+      "status": "UNVERIFIED",
+      "strategy": "Aggregate at native rainfall support. Preserve fine terrain and river features separately.",
+      "temporal_context": "Static elevation (2000 mission), river reference and provisional 2019 AOI. No contemporaneous river observations inferred."
+    },
+    "config_sha256": "841ba7bf453cc55b1d2d7bba766a18ea2cd90996ff2cc55ec7c25d2c939f321b",
+    "coverage": {
+      "elevation_posts": {
+        "nodata": null,
+        "nodata_percent": null,
+        "percent": null,
+        "total": 0,
+        "valid": 0
+      },
+      "feature_distance_pct": null,
+      "footprint": {
+        "area_km2": null,
+        "missing_km2": null,
+        "missing_percent": null,
+        "percent": null,
+        "status": "UNVERIFIED"
+      },
+      "minimum_required_fraction": 0.8,
+      "nominal": "COMPLETE",
+      "rainfall_gaps": [
+        "2022-08"
+      ],
+      "requested_month": "2022-08",
+      "temporal_support": [
+        "2022-08"
+      ]
+    },
+    "eligible_ids": [
+      "geo2019",
+      "kp-citations-v2"
+    ],
+    "inputs": [
+      {
+        "attribution": "CHC CHIRPS v3, doi:10.15780/G2JQ0P",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "chirps/chirps-v3.0.2022.08.tif",
+        "license": "CC BY 4.0 conditions",
+        "path": "rainfall/chirps/v3/chirps-v3.0.2022.08.tif",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "NASA JPL (2013), doi:10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "srtm/N34E072.SRTMGL1.hgt.zip",
+        "license": "One arc-second elevation distribution policy; review granule notices",
+        "path": "dem/srtm/003/N34E072.SRTMGL1.hgt.zip",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "NASA JPL (2013), doi:10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "srtm/N35E072.SRTMGL1.hgt.zip",
+        "license": "One arc-second elevation distribution policy; review granule notices",
+        "path": "dem/srtm/003/N35E072.SRTMGL1.hgt.zip",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "HydroSHEDS Exhibit B and Lehner & Grill (2013)",
+        "classification": "ABSENT",
+        "crs": null,
+        "dataset_id": "rivers/HydroRIVERS_v10_as_shp.zip",
+        "license": "HydroSHEDS core license; no standalone redistribution",
+        "path": "rivers/hydrorivers/v1/HydroRIVERS_v10_as_shp.zip",
+        "receipt_sha256": null,
+        "resolution": null,
+        "retrieved": null,
+        "sha256": null,
+        "source_url": null,
+        "state": "NOT_AVAILABLE",
+        "version": null
+      },
+      {
+        "attribution": "geoBoundaries / Wikipedia",
+        "blockers": [],
+        "bounds": [
+          72.11026181662959,
+          34.53656638802846,
+          72.82688134959466,
+          35.85031503291248
+        ],
+        "bytes": 1083242,
+        "category": "boundary",
+        "checks": {
+          "geometry": "PASS",
+          "integrity": "PASS",
+          "licensing": "WARNING",
+          "provenance": "WARNING",
+          "registration": "PASS"
+        },
+        "classification": "PINNED_SOURCE",
+        "crs": "EPSG:4326",
+        "dataset_id": "geo2019",
+        "file_exists": true,
+        "license": "Public Domain per catalog, review underlying source",
+        "name": "geoBoundaries PAK ADM2",
+        "nodata": null,
+        "original_filename": "geoBoundaries-PAK-ADM2.geojson",
+        "path": "boundaries/geoBoundaries-PAK-ADM2.geojson",
+        "provider": "William & Mary geoLab",
+        "quality": "WARNING",
+        "ready": true,
+        "receipt": null,
+        "receipt_exists": false,
+        "registration": "PINNED_MANIFEST",
+        "resolution": null,
+        "retrieved": null,
+        "scope": "provisional local reference only",
+        "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+        "source_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson",
+        "state": "READY_FOR_ANALYSIS",
+        "temporal_coverage": 2019,
+        "validation": "VALID",
+        "version": "PAK-ADM2-23200576",
+        "warnings": [
+          "Original retrieval timestamp unknown",
+          "2019 provisional geography"
+        ]
+      },
+      {
+        "classification": "CITATION_NOTES",
+        "dataset_id": "kp-citations-v2",
+        "path": "data/interim/kp-citations-v2.csv",
+        "receipt_sha256": "16c7c114e90f0578635fb4ae7a9d65712830c15af6fd9587eb943ec5b1e5be63",
+        "sha256": "f18ee7d43ddec92ddbe0f5b16b6f66df39681923cfb68f278aa53f4b7d402173",
+        "state": "CHECKSUM_MATCHED"
+      }
+    ],
+    "job": "swat-2-5",
+    "months": [
+      "2022-08"
+    ],
+    "outputs": "data/processed/analysis/swat-2-5",
+    "parameters": {
+      "analysis": {
+        "baseline": null,
+        "distance_breaks": [
+          250,
+          500,
+          1000,
+          2500
+        ],
+        "elevation_breaks": [
+          500,
+          1500,
+          3000
+        ],
+        "end": "2022-08",
+        "max_distance_m": 10000,
+        "minimum_years": 3,
+        "river_m": 250,
+        "seasons": {
+          "Jun-Sep": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "slope_breaks": [
+          5,
+          15,
+          30
+        ],
+        "start": "2022-08",
+        "terrain_m": 30
+      },
+      "mcda": {
+        "anchors": {
+          "annual_mm": [
+            0,
+            2500
+          ],
+          "anomaly_mm": [
+            -100,
+            200
+          ],
+          "daily_equivalent": [
+            0,
+            14
+          ],
+          "density": [
+            0,
+            2
+          ],
+          "distance_m": [
+            0,
+            5000
+          ],
+          "elevation_m": [
+            300,
+            3000
+          ],
+          "rain_mm": [
+            0,
+            400
+          ],
+          "slope_deg": [
+            0,
+            30
+          ]
+        },
+        "calibration": "PROVISIONAL_UNCALIBRATED",
+        "method": "Clipped linear weighted sum",
+        "minimum_coverage": 0.8,
+        "missing_policy": "All positive-weight inputs required at every scored location",
+        "normalized": {
+          "distance_m": 0.25,
+          "elevation_m": 0.25,
+          "rain_mm": 0.25,
+          "slope_deg": 0.25
+        },
+        "perturbation": 0.2,
+        "thresholds": [
+          0.33,
+          0.67
+        ],
+        "weights": {
+          "distance_m": 1,
+          "elevation_m": 1,
+          "rain_mm": 1,
+          "slope_deg": 1
+        }
+      },
+      "month": "2022-08"
+    },
+    "software": {
+      "GDAL": "GDAL 3.11.4 \"Eganville\", released 2025/09/04",
+      "geopandas": "1.1.4",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "pyogrio": "0.11.1",
+      "pyproj": "3.7.1",
+      "python": "3.10.21",
+      "shapely": "2.1.2"
+    },
+    "source_artifacts": {
+      "historical/observations.csv": "6e592af335f9036c1020115a9889521df32265b612c2fea52b1d22710cb098e4"
+    },
+    "source_crs": "urn:ogc:def:crs:OGC:1.3:CRS84",
+    "source_job": "swat-2-4",
+    "source_report_sha256": "b8ad43823e416370fa210f7ffcceb45f546c706bfa2115efcb9351abc7576359",
+    "started": "2026-12-18T20:53:19.625538+00:00",
+    "target_crs": "EPSG:32643"
+  },
+  "ended": "2026-12-18T20:53:19.875267+00:00",
+  "limitations": [
+    "Uncalibrated physical screening only. The index is neither a probability nor an expected loss.",
+    "Monthly rainfall does not resolve storm intensity. AOI rainfall and network density are spatial constants.",
+    "Weight perturbations describe sensitivity only. Source errors and model uncertainty remain unquantified.",
+    "Provisional boundary, static terrain and river data, and possible network edge effects.",
+    "Citation observations are not independent validation labels. No accuracy claim."
+  ],
+  "stages": {
+    "evidence": {
+      "errors": [],
+      "statistics": {
+        "citation_observations": 8,
+        "documented_coordinates": 0,
+        "exposure": "EXPOSURE_DATA_UNAVAILABLE",
+        "future_sources": {
+          "exposure": [
+            "population",
+            "buildings",
+            "roads",
+            "bridges",
+            "critical_facilities",
+            "healthcare"
+          ],
+          "vulnerability": [
+            "infrastructure_condition",
+            "fragility",
+            "social_vulnerability"
+          ]
+        },
+        "hazard": "HAZARD_DATA_UNAVAILABLE",
+        "overlap_review": [
+          "ndma-3.1.3.5",
+          "pdma-7416-swat"
+        ],
+        "requirements": [
+          "Independent dated inundation footprints and non-flood reference samples",
+          "Review positional accuracy, event independence and spatial/temporal holdouts",
+          "Hazard frequency and intensity, aligned asset inventories and vulnerability functions"
+        ],
+        "risk": "RISK_ASSESSMENT_BLOCKED",
+        "validation": "INDEPENDENT_LABELS_REQUIRED",
+        "vulnerability": "VULNERABILITY_DATA_UNAVAILABLE"
+      },
+      "status": "RISK_ASSESSMENT_BLOCKED",
+      "warnings": []
+    },
+    "susceptibility": {
+      "errors": [],
+      "statistics": {
+        "aoi": null,
+        "definitions": {
+          "annual_mm": {
+            "anchors": [
+              0,
+              2500
+            ],
+            "definition": "Complete calendar accumulation",
+            "direction": "higher",
+            "limits": [
+              0,
+              120000
+            ],
+            "source": "chirps",
+            "support": "AOI mean of native 0.05 degree centres",
+            "unit": "mm/year"
+          },
+          "anomaly_mm": {
+            "anchors": [
+              -100,
+              200
+            ],
+            "definition": "Departure from qualified calendar baseline",
+            "direction": "higher",
+            "limits": [
+              -10000,
+              10000
+            ],
+            "source": "chirps",
+            "support": "AOI mean of native 0.05 degree centres",
+            "unit": "mm"
+          },
+          "daily_equivalent": {
+            "anchors": [
+              0,
+              14
+            ],
+            "definition": "Monthly depth divided by calendar days",
+            "direction": "higher",
+            "limits": [
+              0,
+              360
+            ],
+            "source": "chirps",
+            "support": "AOI mean of native 0.05 degree centres",
+            "unit": "mm/day"
+          },
+          "density": {
+            "anchors": [
+              0,
+              2
+            ],
+            "definition": "Clipped river length per AOI area",
+            "direction": "higher",
+            "limits": [
+              0,
+              null
+            ],
+            "source": "rivers",
+            "support": "AOI-wide vector summary",
+            "unit": "km/km2"
+          },
+          "distance_m": {
+            "anchors": [
+              0,
+              5000
+            ],
+            "definition": "Proximity to clipped reaches",
+            "direction": "lower",
+            "limits": [
+              0,
+              null
+            ],
+            "source": "rivers",
+            "support": "projected distance grid",
+            "unit": "m"
+          },
+          "elevation_m": {
+            "anchors": [
+              300,
+              3000
+            ],
+            "definition": "Lower terrain as a pooling proxy",
+            "direction": "lower",
+            "limits": [
+              -500,
+              9000
+            ],
+            "source": "srtm",
+            "support": "projected DEM",
+            "unit": "m"
+          },
+          "rain_mm": {
+            "anchors": [
+              0,
+              400
+            ],
+            "definition": "Monthly accumulation",
+            "direction": "higher",
+            "limits": [
+              0,
+              10000
+            ],
+            "source": "chirps",
+            "support": "AOI mean of native 0.05 degree centres",
+            "unit": "mm/month"
+          },
+          "slope_deg": {
+            "anchors": [
+              0,
+              30
+            ],
+            "definition": "Gentler slope as a pooling proxy",
+            "direction": "lower",
+            "limits": [
+              0,
+              90
+            ],
+            "source": "srtm",
+            "support": "projected DEM gradient",
+            "unit": "degrees"
+          }
+        },
+        "indicator_available": {
+          "annual_mm": false,
+          "anomaly_mm": false,
+          "daily_equivalent": false,
+          "density": false,
+          "distance_m": false,
+          "elevation_m": false,
+          "rain_mm": false,
+          "slope_deg": false
+        },
+        "intensity": "UNAVAILABLE: monthly depth cannot resolve storm intensity",
+        "sensitivity": "NOT_ASSESSED",
+        "spatial": null,
+        "values": {
+          "annual_mm": null,
+          "anomaly_mm": null,
+          "daily_equivalent": null,
+          "density": null,
+          "distance_m": null,
+          "elevation_m": null,
+          "rain_mm": null,
+          "slope_deg": null
+        }
+      },
+      "status": "DATA_UNAVAILABLE",
+      "warnings": [
+        "rainfall/chirps/v3/chirps-v3.0.2022.08.tif NOT_AVAILABLE, single month demonstration",
+        "dem/srtm/003/N34E072.SRTMGL1.hgt.zip NOT_AVAILABLE",
+        "dem/srtm/003/N35E072.SRTMGL1.hgt.zip NOT_AVAILABLE",
+        "rivers/hydrorivers/v1/HydroRIVERS_v10_as_shp.zip NOT_AVAILABLE, LICENSE_REVIEW_REQUIRED",
+        "input readiness gate failed: chirps/chirps-v3.0.2022.08.tif, srtm/N34E072.SRTMGL1.hgt.zip, srtm/N35E072.SRTMGL1.hgt.zip, rivers/HydroRIVERS_v10_as_shp.zip, alignment",
+        "A complete Phase 2.4 feature job is required",
+        "Unavailable indicator distance_m",
+        "Unavailable indicator elevation_m",
+        "Unavailable indicator rain_mm",
+        "Unavailable indicator slope_deg"
+      ]
+    }
+  },
+  "status": "DATA_UNAVAILABLE"
+}

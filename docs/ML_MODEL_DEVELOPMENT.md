@@ -1,0 +1,7 @@
+# ML MODEL DEVELOPMENT
+
+Fitting uses scikit-learn 1.7.x with a fixed binary schema. The workstation has 1.7.2. No optional XGBoost or SHAP installation is required. Families are logistic, tree, forest, extra, boost, histogram and svm. The two boosting options are classical and histogram gradient boosting. Forests use one worker. SVM uses an RBF kernel, a 64 MB cache and at most 1,000 rows. All estimators fit training-only StandardScaler transformations. Tree and boosting depths are bounded to 1–8 and ensemble counts to 5–100. Logistic and SVM C ranges from 0.001 to 100. Default seed is 42.
+
+At least 40 complete labeled samples and 10 examples per class are required before partition checks. These conservative software minimums do not establish scientific sample adequacy. There is no automated tuning or resampling. Choose hypotheses, covariates and validation design before examining holdout outcomes. Select models by development folds and reserve independent evidence for confirmation.
+
+The existing worker launches a fixed Python module with a JSON payload, one numerical thread per library and a 240-second fitting timeout. No user-supplied command or serialized estimator is executed. Dependency versions are captured. Numeric snapshots must reproduce fitted outputs within absolute tolerance 1e-7. Histogram tree representation and gradient initialization depend on estimator internals, so rerun round-trip tests before any library upgrade.

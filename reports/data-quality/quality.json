@@ -1,0 +1,127 @@
+{
+  "format": "flood-risk/data-quality/v1",
+  "aoi": {
+    "key": "swat",
+    "name": "Swat",
+    "feature": "23200576B1823729187559",
+    "provisional": true,
+    "year": 2019,
+    "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+    "bounds": [
+      72.11026181662959,
+      34.53656638802846,
+      72.82688134959466,
+      35.85031503291248
+    ],
+    "area_km2": 5023.359603539533
+  },
+  "range": [
+    "2022-08",
+    "2022-08"
+  ],
+  "datasets": {
+    "geo2019": {
+      "quality": "WARNING",
+      "checks": {
+        "integrity": "PASS",
+        "geometry": "PASS",
+        "provenance": "WARNING",
+        "licensing": "WARNING",
+        "registration": "PASS"
+      },
+      "issue": null,
+      "warnings": [
+        "Original retrieval timestamp unknown",
+        "2019 provisional geography"
+      ]
+    },
+    "chirps/chirps-v3.0.2022.08.tif": {
+      "quality": "NOT_ASSESSED",
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "NOT_ASSESSED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "resolution": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED",
+        "temporal": "FAIL",
+        "nodata": "NOT_ASSESSED"
+      },
+      "issue": null,
+      "warnings": []
+    },
+    "srtm/N34E072.SRTMGL1.hgt.zip": {
+      "quality": "NOT_ASSESSED",
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "NOT_ASSESSED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "resolution": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED",
+        "nodata": "NOT_ASSESSED"
+      },
+      "issue": null,
+      "warnings": []
+    },
+    "srtm/N35E072.SRTMGL1.hgt.zip": {
+      "quality": "NOT_ASSESSED",
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "NOT_ASSESSED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "resolution": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED",
+        "nodata": "NOT_ASSESSED"
+      },
+      "issue": null,
+      "warnings": []
+    },
+    "rivers/HydroRIVERS_v10_as_shp.zip": {
+      "quality": "NOT_ASSESSED",
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "LICENSE_REVIEW_REQUIRED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "geometry": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED"
+      },
+      "issue": null,
+      "warnings": []
+    }
+  },
+  "elevation": {
+    "valid": 0,
+    "total": 0,
+    "percent": null,
+    "nodata_percent": null,
+    "nodata": null
+  },
+  "footprint": {
+    "status": "UNVERIFIED",
+    "percent": null,
+    "area_km2": null,
+    "missing_km2": null,
+    "missing_percent": null
+  },
+  "nominal": "COMPLETE",
+  "duplicate_tiles": []
+}

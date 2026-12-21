@@ -1,0 +1,5 @@
+# MODEL EXPLAINABILITY
+
+The service permutes each feature five times within each held-out partition and records the average drop in balanced accuracy and its across-fold spread. Negative results can reflect sampling variation. A single holdout has no estimable across-fold uncertainty. Tree impurity importance is also recorded where available and may favour high-cardinality variables.
+
+Training-support Pearson correlations flag absolute correlations of at least 0.9. Constant columns can have undefined correlation. Correlated features can mask one another. Logistic coefficients describe signed conditional associations per standardized unit. The local report decomposes final-model log odds into intercept plus feature contributions for up to ten evaluated rows. For cross-validation the final estimator is refitted, so those local contributions describe the refit rather than held-out prediction explanations. Nonlinear local explanations and SHAP are outside this release. No causal effect is implied.

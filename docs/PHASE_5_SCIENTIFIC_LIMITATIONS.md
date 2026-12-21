@@ -1,0 +1,3 @@
+# PHASE 5 SCIENTIFIC LIMITATIONS
+
+FloodScope supports research review only. Swat uses a provisional 2019 boundary. August 2022 is one historical monthly observation period. A recent acquisition timestamp does not make it current. Eight documentary citations can overlap and lack verified point coordinates. Missing terrain, hydrology, gauges, independently validated forecast models, ground truth, exposure and vulnerability prevent operational monitoring and risk assessment. Susceptibility cannot supply flood probability or a forecast. Quality flags describe local evidence and must never be treated as public warnings.

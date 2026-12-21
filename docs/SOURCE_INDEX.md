@@ -1,0 +1,102 @@
+# Source index
+
+Static declarations by module. Presence alone does not demonstrate runtime behavior.
+
+- backend/app/database/__init__.py - database_url, engine, tables, project_only, setup
+- backend/app/database/__main__.py - Package or entry point
+- backend/app/database/ingest.py - resolve, write, ingest
+- gis/__init__.py - Package or entry point
+- gis/__main__.py - main
+- gis/acquire.py - manifest, digest, register_tile, verify, TransferError, transport_error, acquire
+- gis/alignment.py - AOI, load_aoi_config, validate_geometry, geographic_area_km2, resolve_aoi
+- gis/analysis/__init__.py - Package or entry point
+- gis/analysis/features.py - validate, combine
+- gis/analysis/intelligence.py - Evidence, Insight, groups, historical, distribution, sample, rainfall, spatial, quality, insights
+- gis/analysis/jobs.py - now, encode, paths, checks, render, normalized, publish, verify
+- gis/analysis/pipeline.py - parameters, versions, inspect, recheck, processors, execute, run_job, main
+- gis/analysis/rainfall.py - period, calendar, analyze
+- gis/analysis/spatial.py - project, gdal, Grid, Samples
+- gis/analysis/terrain.py - derivatives, analyze, derive
+- gis/analysis/vectors.py - clipped, proximity, rivers, locate, citation_rows, historical
+- gis/api/__init__.py - Package or entry point
+- gis/api/analytics.py - evidence, analyze, dispatch
+- gis/api/app.py - dispatch, serialize, handle_read, Handler, access, make_app, serve
+- gis/api/exports.py - encode, cell, spreadsheet, project, create, read
+- gis/api/modelling.py - engine, labels, supplement, matrix, require_current, run, request, compact, compare, overview, dispatch, report
+- gis/api/monitor.py - clock, settings, probe, latest, ledger, snapshot, check, submit, scheduled, respond, route, report
+- gis/api/paper.py - literal, brief
+- gis/api/products.py - bounded, candidates, dependencies, rain_view, raster_view, vector_view, materialize, catalog
+- gis/api/schemas.py - Problem, identifier, interval, submission, public
+- gis/api/service.py - areas, geography, citations, inventory_view, kind_of, report, execute, Manager
+- gis/assessment/__init__.py - Package or entry point
+- gis/assessment/cli.py - settings, inspect, verify, run, main
+- gis/assessment/model.py - indicator, number, weights, configure, normalize, scenarios, score, classify, values_for, summary, readiness
+- gis/assessment/spatial.py - check_grid, align, screen
+- gis/coverage.py - Coverage, TileCoverage, Selection, tile_footprint, calculate_coverage, configured_coverage
+- gis/data.py - documents, render, generate, fetch, main
+- gis/environment.py - extent_coverage, raster_metadata, rainfall_samples, elevation_posts, river_metadata
+- gis/events.py - district_names, review
+- gis/intake.py - months, rainfall_name, timestamp, inspect_original, intake, download, check_receipt
+- gis/inventory.py - inspect_entry, build, markdown, publish, main
+- gis/monitoring.py - stamp, code, number, config, feed, series, findings, candidates, transition, update
+- gis/pipeline.py - batch, reviewed_notes, observations, boundaries, reaches, prepare, execute
+- gis/quality.py - verdict, rain_series, verified, assess, compatibility, enrich
+- gis/raster.py - validate_grid, terrain, rain_series, inspect
+- gis/registry.py - register
+- gis/reporting.py - build_evidence, render_markdown, generate, main
+- gis/vector.py - overlap, audit, subset_rivers
+- gis/workflow.py - result_code, child_hash, verify, stage, publish, main
+- ml/__init__.py - Package or entry point
+- ml/learning.py - parameters, partitions, estimator, tree_record, freeze, infer, diagnostics, fit
+- ml/mapping.py - predict, rasters
+- ml/registry.py - encode, checked, reviewed, Registry
+- ml/samples.py - grid_id, label_index, aggregate, supplemental, matrix
+- ml/worker.py - isolated_fit
+- tests/check_docs.py - Package or entry point
+- tests/test_acquire.py - response, job, client, test_manifest, test_fetch_verify_cache_and_refuse_corruption, test_resume, test_retry_and_failure, test_guardrails, test_bad_file, test_metadata_and_service_errors, test_head_retry, test_catalog, test_policy_and_timeouts, test_transport_limit_and_http
+- tests/test_alignment.py - test_load_configuration, test_original_swat_and_source_preservation, test_development_window_does_not_need_source, test_unknown_aoi, test_missing_config, test_missing_source, test_source_hash_mismatch, test_synthetic_district_errors, test_synthetic_equatorial_square, test_synthetic_hole_and_disconnected_parts, test_synthetic_bad_geometry, test_synthetic_nonfinite, test_synthetic_crs_rejected
+- tests/test_analysis.py - fixture, aoi, params, test_synthetic_full_engine, test_project_mask, test_wrong_crs_and_geometry, test_samples, test_calendar_and_cross_year, test_anomaly, test_terrain_angles_and_voids, test_empty_river_and_crs, test_evidence_accuracy, test_feature_schema_and_provenance, test_paths, test_failure_and_absence, test_bad_configuration, test_genuine_historical, genuine, test_genuine_environment, test_cli_offline_job, test_unknown_historical_date
+- tests/test_aoi_config.py - unique, load, fields, validate, test_project_defaults, test_missing, test_invalid, test_another_inventoried_district_can_be_added_in_memory, test_duplicate_key
+- tests/test_api.py - TestLocal, test_invalid_config, test_contract, test_redact
+- tests/test_assessment.py - test_bad_weights, test_config_bounds, test_weight_normalization_and_sensitivity, test_indicators, test_missing_and_nodata, test_no_loss_inference, test_alignment_rejection, test_synthetic_rasters_and_coverage, test_configuration_cli, test_offline_reports
+- tests/test_coverage.py - synthetic, test_actual_swat, test_original_development_window, test_nominal_bounds, test_invalid_id, test_missing_selection, test_config_is_source_of_selection, test_relationships, test_nearly_complete_is_partial, test_hole_and_disconnected_components, test_mixed_line_and_polygon_contact, test_duplicates_do_not_inflate_partial_area, test_overlapping_synthetic_clips_use_union, test_missing_invalid_and_stale_aoi
+- tests/test_data.py - empty, test_missing_series, test_duplicate_tile, test_state_requires_real_evidence, test_alignment_scenarios, test_repeat_publication, test_cli_offline, test_cli_errors
+- tests/test_database.py - test_config, test_ddl
+- tests/test_gis.py - test_audit, test_transform, test_no_observable_extent, test_river_window, test_report_flags, test_monthly, test_terrain, test_grid, test_rasterio_window, test_gdal_grid_on_disk
+- tests/test_integration.py - test_real_notes, require_asset, test_real_boundary, test_real_raster, test_real_rivers, test_live_postgis, test_live_rollback
+- tests/test_intelligence.py - rows, test_complete_periods_and_no_baseline, test_missing_month_and_incomplete_spatial_support, test_empty_time_range_evidence, test_duplicate_month, test_classes_have_inclusive_lower_bounds, test_invalid_values, test_review_retains_all_ids_and_distinguishes_zero, test_unknowns_are_not_matches, test_missing_input_insights, test_no_unbounded_requests, test_real_product_if_available
+- tests/test_inventory.py - offline, window, inventory, blank_grid, hgt, lines, test_calendar, test_invalid_range, test_missing_and_reproducible, test_repeated_full_intake_preserves_original_and_receipt, test_month_and_checksum, test_chirps_v3_global_grid, test_v2_name_rejected_before_intake, test_untagged_chirps_fill, test_bad_grid, test_hgt_and_receipt, test_wrong_member_or_corrupt, test_footprint_union, test_river_rejected, test_river_extract, test_transfer_mock, test_review_and_credentials, test_changed_after_inspection, test_nodata_only, test_missing_decoder_and_orphan, test_unregistered_and_conflict, test_duplicate_river_records, test_synthetic_exclusion_and_receipt_binding, test_interrupted_download_is_private, test_duplicate_calendar_labels, test_missing_original_and_unconfirmed_endpoint, test_synthetic_void_and_shared_edge, test_extra_hgt_member_rejected
+- tests/test_ml.py - fixture, test_models, test_buffer_and_duplicates, test_invalid_config, test_leakage, test_mapping, support, test_nulls_and_labels, test_support, test_registry, test_comparable_only, test_genuine_rainfall_readonly, test_isolated_training_and_activation, test_real_dataset_export, test_projected_raster_support, test_derivative_contract, test_no_synthetic_label_pin, test_abstain_on_unreviewed_map, test_network_density_support, test_no_execution_of_untrusted_states
+- tests/test_monitor.py - fixture, test_forecast_gates, test_observation_identity, test_rain_gap, test_lifecycle, test_probe, test_schedule_and_ledger, test_assistant, test_assistant_topic_boundaries
+- tests/test_pipeline.py - test_target_guard, test_registration_no_signed_url, test_inventory_checksum, test_exact_intersection, test_offline_transaction
+- tests/test_products.py - test_response_limit, test_registered_swat_products, test_reject_missing_inputs, test_reject_unacknowledged_terms, test_incomplete_artifact_not_listed, test_monthly_cell_integrity, test_output_checksum_before_decode, test_interrupted_publication_has_no_commit_marker
+- tests/test_registration.py - offline, tiff, river_zip, fixture, test_offline_intake_and_cached_read, test_in_place_and_legacy_command, test_other_tile, test_checksum_and_unregistered_conflict, test_already_registered_bytes_with_other_name, test_invalid_acquisition_time, test_missing_or_untrusted_source, test_bad_tiff, test_bad_tile_member, test_river_terms_sidecar_and_corrupt_archive, test_cli_and_receipt_integrity, test_crc_failure, test_orphan_receipt_never_replaced, test_invalid_filename
+- tests/test_reporting.py - test_published_pair_agrees, test_regenerate_from_pinned_input, test_missing_boundary_writes_nothing, test_invalid_candidates, test_preserve_unrelated_outputs, test_report_cli_rejects_writes, test_report_cli_default
+- tests/test_workflow.py - test_redacted_policy_denial, test_conflicting_sizes, test_resume_only_missing, test_separate_temporal_spatial, test_edge_evidence, test_codes, test_offline_chain, test_verified_original_reintake, test_genuine_chain_if_ready
+
+## Phase records
+
+- [Phase 1 | Authoritative district boundary sources for Khyber Pakhtunkhwa](phase-1-authoritative-boundary-source-investigation.md)
+- [Pakistan ADM2 | Phase 1 read-only GIS validation](phase-1-pak-adm2-gis-validation.md)
+- [Phase 1 | Khyber Pakhtunkhwa district names, Census 2023](phase-1-pbs-2023-district-reference.md)
+- [Phase 2.13 · Research analytics](phase-2-13.md)
+- [Acquire and inventory environmental data](phase-2-3.md)
+- [Phase 2.4 | Geospatial flood analysis engine](phase-2-4.md)
+- [Phase 2.5 | Exploratory flood susceptibility](phase-2-5.md)
+- [Phase 2.6 | Genuine environmental intake and verification](phase-2-6.md)
+- [Phase 2.7 local backend](phase-2-7.md)
+- [Phase 2.8 · FloodScope local dashboard](phase-2-8.md)
+- [Phase 2.9 genuine-data verification](phase-2-9-genuine-data-verification.md)
+- [Phase 2.9 · Verified environmental products](phase-2-9.md)
+- [Phase 2 engineering report and runbook](phase-2-data-engineering-report.md)
+- [PHASE 2 13 REPORT](PHASE_2_13_REPORT.md)
+- [PHASE 2 14 REPORT](PHASE_2_14_REPORT.md)
+- [PHASE 2 15 REPORT](PHASE_2_15_REPORT.md)
+- [PHASE 2 16 REPORT](PHASE_2_16_REPORT.md)
+- [PHASE 2 17 REPORT](PHASE_2_17_REPORT.md)
+- [PHASE 4 AI ML ARCHITECTURE](PHASE_4_AI_ML_ARCHITECTURE.md)
+- [Phase 4 · FloodScope modelling verification](PHASE_4_FINAL_REPORT.md)
+- [PHASE 4 SCIENTIFIC LIMITATIONS](PHASE_4_SCIENTIFIC_LIMITATIONS.md)
+- [PHASE 5 ARCHITECTURE](PHASE_5_ARCHITECTURE.md)
+- [PHASE 5 FINAL REPORT](PHASE_5_FINAL_REPORT.md)
+- [PHASE 5 SCIENTIFIC LIMITATIONS](PHASE_5_SCIENTIFIC_LIMITATIONS.md)

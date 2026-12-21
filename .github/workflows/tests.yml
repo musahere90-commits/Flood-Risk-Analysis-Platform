@@ -1,0 +1,49 @@
+name: FloodScope quality
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6.0.3
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6.2.0
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v6.4.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Node regression tests
+        run: npm test
+      - name: Install GIS tools and check dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gdal-bin
+          python -m pip install -r requirements.txt
+          python -m pip check
+          gdalinfo --version
+      - name: Syntax and documentation
+        run: |
+          python -m compileall -q backend gis ml tests
+          for module in frontend/src/*.mjs; do node --check "$module"; done
+          python -c "import gis.api.app, ml.learning, gis.monitoring"
+          python tests/check_docs.py
+      - name: Public provisional AOI only
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          entry = json.loads(pathlib.Path("data/datasets.json").read_text())["geo2019"]
+          url = entry["url"]
+          if not url.startswith("https://www.geoboundaries.org/data/snapshots/"):
+              raise ValueError("unexpected provider")
+          body = subprocess.check_output(["curl","--proto","=https","--fail","--silent","--show-error","--max-time","60","--max-filesize","2000000",url])
+          if hashlib.sha256(body).hexdigest() != "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0":
+              raise ValueError("boundary mismatch")
+          with open("data/raw/boundaries/geoBoundaries-PAK-ADM2.geojson","xb") as out:
+              out.write(body)
+          PY
+      - run: python -m pytest -q -rs --junitxml=pytest.xml

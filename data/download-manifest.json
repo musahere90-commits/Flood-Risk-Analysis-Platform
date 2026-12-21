@@ -1,0 +1,58 @@
+{
+  "review_date": "2026-12-18",
+  "dataset_manifest": "datasets.json",
+  "checksums": "checksums.sha256",
+  "scope": "Phase 2 local intake. Web page research is recorded separately in docs/data-source-register.md.",
+  "assets": [
+    {
+      "name": "geo2019",
+      "state": "existing-verified",
+      "bytes": 1083242,
+      "retrieved_utc": null
+    },
+    {
+      "name": "chirps",
+      "phase_2_6_transfer": "One HEAD attempt, ConnectionError [WinError 10013]. No bytes or receipt published.",
+      "phase_2_3_5_transfer": "One attempt, DOWNLOAD_FAILED (ConnectionError), no bytes or receipt published",
+      "phase_2_3_transfer": "DOWNLOAD_FAILED (ConnectionError), no original or receipt",
+      "catalog_evidence": "CHC monthly global tifs index lists chirps-v3.0.2022.08.tif (22.5 MiB). Local HTTPS connection failed.",
+      "operation": "HEAD",
+      "state": "blocked",
+      "reason": "WinError 10013"
+    },
+    {
+      "name": "rivers",
+      "operation": "HEAD",
+      "state": "blocked",
+      "reason": "WinError 10013"
+    },
+    {
+      "name": "wfp",
+      "operation": "GET metadata",
+      "state": "blocked",
+      "reason": "WinError 10013"
+    },
+    {
+      "name": "srtm-catalog",
+      "operation": "GET metadata",
+      "state": "blocked",
+      "reason": "WinError 10013"
+    },
+    {
+      "name": "srtm",
+      "operation": "HEAD search page",
+      "state": "blocked",
+      "reason": "WinError 10013"
+    },
+    {
+      "name": "pdma",
+      "operation": "HEAD",
+      "state": "blocked",
+      "reason": "WinError 10013"
+    },
+    {
+      "name": "ndma",
+      "state": "indexed-reference-only"
+    }
+  ]
+}

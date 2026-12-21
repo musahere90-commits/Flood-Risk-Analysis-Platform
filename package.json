@@ -1,6 +1,7 @@
 {
   "name": "kpk-flood-risk",
+  "version": "1.0.0",
   "private": true,
   "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test tests/setup.test.cjs" }
+  "scripts": { "test": "node --test tests/setup.test.cjs tests/frontend.test.mjs" }
 }

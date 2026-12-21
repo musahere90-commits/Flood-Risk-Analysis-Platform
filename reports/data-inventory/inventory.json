@@ -1,0 +1,414 @@
+{
+  "format": "flood-risk/data-inventory/v1",
+  "duplicate_tiles": [],
+  "aoi": {
+    "key": "swat",
+    "name": "Swat",
+    "feature": "23200576B1823729187559",
+    "provisional": true,
+    "year": 2019,
+    "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+    "bounds": [
+      72.11026181662959,
+      34.53656638802846,
+      72.82688134959466,
+      35.85031503291248
+    ],
+    "area_km2": 5023.359603539533
+  },
+  "range": [
+    "2022-08",
+    "2022-08"
+  ],
+  "required_tiles": [
+    "N34E072",
+    "N35E072"
+  ],
+  "nominal": "COMPLETE",
+  "missing_or_invalid_months": [
+    "2022-08"
+  ],
+  "missing_or_invalid_tiles": [
+    "N34E072",
+    "N35E072"
+  ],
+  "actual_srtm_extent": {
+    "status": "UNVERIFIED",
+    "percent": null,
+    "area_km2": null,
+    "missing_km2": null,
+    "missing_percent": null
+  },
+  "valid_elevation_pixel_coverage": "UNVERIFIED",
+  "elevation_posts": {
+    "valid": 0,
+    "total": 0,
+    "percent": null,
+    "nodata_percent": null,
+    "nodata": null
+  },
+  "duplicate_months": [],
+  "rainfall_scope": "single-month demonstration",
+  "limitations": [
+    "Transfers require direct HTTPS access. See the download manifest for prior failures.",
+    "A complete requested interval does not establish full historical coverage.",
+    "NASA downloads require authorized access. HydroRIVERS requires terms review.",
+    "Provider declarations and local digests do not independently authenticate origin."
+  ],
+  "availability": {
+    "chirps": "UNVERIFIED",
+    "srtm": "UNVERIFIED",
+    "rivers": "UNVERIFIED"
+  },
+  "profiles": {
+    "chirps": {
+      "version": "3.0 monthly",
+      "reference_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/tifs/chirps-v3.0.2022.08.tif",
+      "provider": "UCSB Climate Hazards Center",
+      "license": "CC BY 4.0 conditions"
+    },
+    "srtm": {
+      "version": "SRTMGL1.003",
+      "reference_url": "https://search.earthdata.nasa.gov/search?q=SRTMGL1.003",
+      "provider": "NASA JPL / LP DAAC",
+      "license": "One arc-second elevation distribution policy; review granule notices"
+    },
+    "rivers": {
+      "version": "HydroRIVERS 1.0 Asia",
+      "reference_url": "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_as_shp.zip",
+      "provider": "HydroSHEDS / WWF",
+      "license": "HydroSHEDS core license; no standalone redistribution"
+    }
+  },
+  "files": [
+    {
+      "kind": "chirps",
+      "name": "CHIRPS v3 monthly",
+      "required": true,
+      "path": "rainfall/chirps/v3/chirps-v3.0.2022.08.tif",
+      "provider": "UCSB Climate Hazards Center",
+      "attribution": "CHC CHIRPS v3, doi:10.15780/G2JQ0P",
+      "license": "CC BY 4.0 conditions",
+      "terms_url": "https://www.chc.ucsb.edu/data/chirps3",
+      "type": "raster",
+      "source_url": null,
+      "version": null,
+      "retrieved": null,
+      "sha256": null,
+      "bytes": null,
+      "spatial": null,
+      "file_exists": false,
+      "receipt_exists": false,
+      "classification": "ABSENT",
+      "registration": "NOT_REGISTERED",
+      "validation": "NOT_AVAILABLE",
+      "issue": null,
+      "dataset_id": "chirps/chirps-v3.0.2022.08.tif",
+      "original_filename": "chirps-v3.0.2022.08.tif",
+      "category": "rainfall",
+      "receipt": null,
+      "crs": null,
+      "bounds": null,
+      "resolution": null,
+      "nodata": null,
+      "reference_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/tifs/chirps-v3.0.2022.08.tif",
+      "expected_version": "3.0 monthly",
+      "state": "NOT_AVAILABLE",
+      "ready": false,
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "NOT_ASSESSED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "resolution": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED",
+        "temporal": "FAIL",
+        "nodata": "NOT_ASSESSED"
+      },
+      "quality": "NOT_ASSESSED",
+      "blockers": [
+        "NOT_AVAILABLE",
+        "single month demonstration"
+      ]
+    },
+    {
+      "kind": "srtm",
+      "name": "NASA SRTMGL1",
+      "required": true,
+      "path": "dem/srtm/003/N34E072.SRTMGL1.hgt.zip",
+      "provider": "NASA JPL / LP DAAC",
+      "attribution": "NASA JPL (2013), doi:10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+      "license": "One arc-second elevation distribution policy; review granule notices",
+      "terms_url": "https://lpdaac.usgs.gov/documents/13/SRTM_Quick_Guide.pdf",
+      "type": "raster",
+      "source_url": null,
+      "version": null,
+      "retrieved": null,
+      "sha256": null,
+      "bytes": null,
+      "spatial": null,
+      "file_exists": false,
+      "receipt_exists": false,
+      "classification": "ABSENT",
+      "registration": "NOT_REGISTERED",
+      "validation": "NOT_AVAILABLE",
+      "issue": null,
+      "dataset_id": "srtm/N34E072.SRTMGL1.hgt.zip",
+      "original_filename": "N34E072.SRTMGL1.hgt.zip",
+      "category": "elevation",
+      "receipt": null,
+      "crs": null,
+      "bounds": null,
+      "resolution": null,
+      "nodata": null,
+      "reference_url": "https://search.earthdata.nasa.gov/search?q=SRTMGL1.003",
+      "expected_version": "SRTMGL1.003",
+      "state": "NOT_AVAILABLE",
+      "ready": false,
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "NOT_ASSESSED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "resolution": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED",
+        "nodata": "NOT_ASSESSED"
+      },
+      "quality": "NOT_ASSESSED",
+      "blockers": [
+        "NOT_AVAILABLE"
+      ]
+    },
+    {
+      "kind": "srtm",
+      "name": "NASA SRTMGL1",
+      "required": true,
+      "path": "dem/srtm/003/N35E072.SRTMGL1.hgt.zip",
+      "provider": "NASA JPL / LP DAAC",
+      "attribution": "NASA JPL (2013), doi:10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+      "license": "One arc-second elevation distribution policy; review granule notices",
+      "terms_url": "https://lpdaac.usgs.gov/documents/13/SRTM_Quick_Guide.pdf",
+      "type": "raster",
+      "source_url": null,
+      "version": null,
+      "retrieved": null,
+      "sha256": null,
+      "bytes": null,
+      "spatial": null,
+      "file_exists": false,
+      "receipt_exists": false,
+      "classification": "ABSENT",
+      "registration": "NOT_REGISTERED",
+      "validation": "NOT_AVAILABLE",
+      "issue": null,
+      "dataset_id": "srtm/N35E072.SRTMGL1.hgt.zip",
+      "original_filename": "N35E072.SRTMGL1.hgt.zip",
+      "category": "elevation",
+      "receipt": null,
+      "crs": null,
+      "bounds": null,
+      "resolution": null,
+      "nodata": null,
+      "reference_url": "https://search.earthdata.nasa.gov/search?q=SRTMGL1.003",
+      "expected_version": "SRTMGL1.003",
+      "state": "NOT_AVAILABLE",
+      "ready": false,
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "NOT_ASSESSED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "resolution": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED",
+        "nodata": "NOT_ASSESSED"
+      },
+      "quality": "NOT_ASSESSED",
+      "blockers": [
+        "NOT_AVAILABLE"
+      ]
+    },
+    {
+      "kind": "rivers",
+      "name": "HydroRIVERS Asia",
+      "required": true,
+      "path": "rivers/hydrorivers/v1/HydroRIVERS_v10_as_shp.zip",
+      "provider": "HydroSHEDS / WWF",
+      "attribution": "HydroSHEDS Exhibit B and Lehner & Grill (2013)",
+      "license": "HydroSHEDS core license; no standalone redistribution",
+      "terms_url": "https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf",
+      "type": "vector",
+      "source_url": null,
+      "version": null,
+      "retrieved": null,
+      "sha256": null,
+      "bytes": null,
+      "spatial": null,
+      "file_exists": false,
+      "receipt_exists": false,
+      "classification": "ABSENT",
+      "registration": "NOT_REGISTERED",
+      "validation": "NOT_AVAILABLE",
+      "issue": null,
+      "dataset_id": "rivers/HydroRIVERS_v10_as_shp.zip",
+      "original_filename": "HydroRIVERS_v10_as_shp.zip",
+      "category": "river network",
+      "receipt": null,
+      "crs": null,
+      "bounds": null,
+      "resolution": null,
+      "nodata": null,
+      "reference_url": "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_as_shp.zip",
+      "expected_version": "HydroRIVERS 1.0 Asia",
+      "state": "NOT_AVAILABLE",
+      "ready": false,
+      "checks": {
+        "original": "FAIL",
+        "registration": "FAIL",
+        "integrity": "NOT_ASSESSED",
+        "metadata": "NOT_ASSESSED",
+        "provenance": "NOT_ASSESSED",
+        "licensing": "LICENSE_REVIEW_REQUIRED",
+        "spatial": "NOT_ASSESSED",
+        "duplicates": "NOT_ASSESSED",
+        "geometry": "NOT_ASSESSED",
+        "overlap": "NOT_ASSESSED"
+      },
+      "quality": "NOT_ASSESSED",
+      "blockers": [
+        "NOT_AVAILABLE",
+        "LICENSE_REVIEW_REQUIRED"
+      ]
+    }
+  ],
+  "boundary": {
+    "dataset_id": "geo2019",
+    "category": "boundary",
+    "name": "geoBoundaries PAK ADM2",
+    "provider": "William & Mary geoLab",
+    "version": "PAK-ADM2-23200576",
+    "path": "boundaries/geoBoundaries-PAK-ADM2.geojson",
+    "file_exists": true,
+    "original_filename": "geoBoundaries-PAK-ADM2.geojson",
+    "source_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson",
+    "retrieved": null,
+    "bytes": 1083242,
+    "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0",
+    "crs": "EPSG:4326",
+    "bounds": [
+      72.11026181662959,
+      34.53656638802846,
+      72.82688134959466,
+      35.85031503291248
+    ],
+    "temporal_coverage": 2019,
+    "resolution": null,
+    "nodata": null,
+    "license": "Public Domain per catalog, review underlying source",
+    "attribution": "geoBoundaries / Wikipedia",
+    "receipt": null,
+    "receipt_exists": false,
+    "registration": "PINNED_MANIFEST",
+    "classification": "PINNED_SOURCE",
+    "validation": "VALID",
+    "quality": "WARNING",
+    "checks": {
+      "integrity": "PASS",
+      "geometry": "PASS",
+      "provenance": "WARNING",
+      "licensing": "WARNING",
+      "registration": "PASS"
+    },
+    "state": "READY_FOR_ANALYSIS",
+    "ready": true,
+    "scope": "provisional local reference only",
+    "blockers": [],
+    "warnings": [
+      "Original retrieval timestamp unknown",
+      "2019 provisional geography"
+    ]
+  },
+  "rainfall": {
+    "expected": 1,
+    "acquired": 0,
+    "valid": 0,
+    "first_available": null,
+    "last_available": null,
+    "missing": [
+      "2022-08"
+    ],
+    "gaps": [
+      "2022-08"
+    ],
+    "invalid": [],
+    "duplicates": [],
+    "completeness_percent": 0.0,
+    "scope": "single-month demonstration",
+    "entries": [
+      {
+        "month": "2022-08",
+        "path": "rainfall/chirps/v3/chirps-v3.0.2022.08.tif",
+        "dataset_id": "chirps/chirps-v3.0.2022.08.tif",
+        "source_url": null,
+        "retrieved": null,
+        "bytes": null,
+        "registration": "NOT_REGISTERED",
+        "acquired": false,
+        "sha256": null,
+        "valid": false,
+        "validation": "NOT_AVAILABLE",
+        "receipt": null,
+        "classification": "ABSENT"
+      }
+    ]
+  },
+  "compatibility": {
+    "status": "UNVERIFIED",
+    "missing_or_unverified": [
+      "chirps/chirps-v3.0.2022.08.tif",
+      "srtm/N34E072.SRTMGL1.hgt.zip",
+      "srtm/N35E072.SRTMGL1.hgt.zip",
+      "rivers/HydroRIVERS_v10_as_shp.zip"
+    ],
+    "crs_match": null,
+    "overlap": null,
+    "rainfall_interval_complete": false,
+    "resolution_degrees": {},
+    "temporal_context": "Static elevation (2000 mission), river reference and provisional 2019 AOI. No contemporaneous river observations inferred.",
+    "strategy": "Aggregate at native rainfall support. Preserve fine terrain and river features separately."
+  },
+  "readiness": {
+    "ready": false,
+    "blockers": {
+      "chirps/chirps-v3.0.2022.08.tif": [
+        "NOT_AVAILABLE",
+        "single month demonstration"
+      ],
+      "srtm/N34E072.SRTMGL1.hgt.zip": [
+        "NOT_AVAILABLE"
+      ],
+      "srtm/N35E072.SRTMGL1.hgt.zip": [
+        "NOT_AVAILABLE"
+      ],
+      "rivers/HydroRIVERS_v10_as_shp.zip": [
+        "NOT_AVAILABLE",
+        "LICENSE_REVIEW_REQUIRED"
+      ],
+      "alignment": [
+        "UNVERIFIED"
+      ]
+    },
+    "scope": "Input readiness only. Select and justify a historical interval before modelling."
+  }
+}
